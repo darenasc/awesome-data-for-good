@@ -161,6 +161,7 @@ Curated list of resources about Data for Good, Data Science for Good, Data Scien
 * [The AI Resist List](https://airesistlist.org). Actions against the empire of AI.
 * [The Humanitarian Data Exchange](https://data.humdata.org). Find, share and use humanitarian data all in one place.
 * [THE TECH WORKER HANDBOOK](https://techworkerhandbook.org). The Tech Worker Handbook is a collection of resources for tech workers who are looking to make more informed decisions about whether to speak out on issues that are in the public interest.
+* [The Theory of Change Process Toolkit](https://analysisfunction.civilservice.gov.uk/policy-store/the-analysis-function-theory-of-change-toolkit/). Guidance for Outcome Delivery Plans.
 * [World Inequality Database](https://wid.world).
 * [Work in Data4Good!](https://data4good.work). A list of organizations that leverage data for social and environmental good.
 
