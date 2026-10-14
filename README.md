@@ -101,9 +101,10 @@ Curated list of resources about Data for Good, Data Science for Good, Data Scien
 * [Partnership on AI (PAI)](https://partnershiponai.org). Non-profit partnership of academic, civil society, industry, and media organizations creating solutions so that AI advances positive outcomes for people and society.
 * [OECD AI Policy Observatory](https://oecd.ai/en/). We provide data and multi-disciplinary analysis on artificial intelligence. Our diverse global community of partners makes this platform a unique source of information and dialogue on AI.
 * [SoGooD²ata](https://sogooddata.org/). Spanish NGO which aims at solving social issues applying data science techniques.
+* [Stanford Institute for Human-Centered AI (HAI)](https://hai.stanford.edu). Advancing AI and data science research, education, policy, and practice to improve the human condition.
+* [ThinkTech NGO](https://www.thinktech.ngo). ThinkTech is a politically neutral non-governmental organisation. We are committed to the independence and autonomy of ThinkTech’s projects and do not accept funding that is conditioned upon conducting research in a particular manner, achieving a particular result, or taking a predetermined position.
 * [UN Global Pulse](https://www.unglobalpulse.org). Brings together governments, UN entities and partners from academia and the private sector to design, co-create and scale innovations.
 * [Viz for social good](https://www.vizforsocialgood.com). Connecting data enthusiasts with mission-driven organizations.
-* [ThinkTech NGO](https://www.thinktech.ngo). ThinkTech is a politically neutral non-governmental organisation. We are committed to the independence and autonomy of ThinkTech’s projects and do not accept funding that is conditioned upon conducting research in a particular manner, achieving a particular result, or taking a predetermined position.
 
 ## Readings
 
