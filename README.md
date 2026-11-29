@@ -70,6 +70,7 @@ Curated list of resources about Data for Good, Data Science for Good, Data Scien
 
 * [UN Sustainable Development Goals](https://sdgs.un.org/goals)
 * [Global Index on Responsible AI](https://www.responsibleaiindex.org)
+* [PowerCheck](https://yorkoy.github.io/powercheck/) - Open-source, non-profit site showing how well power is checked in every country, built only from trusted public data (World Bank, V-Dem).
 
 ## Organisations
 
