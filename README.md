@@ -169,6 +169,7 @@ Curated list of resources about Data for Good, Data Science for Good, Data Scien
 ### Tools and libraries
 
 * [PhilanthroPy](https://github.com/PhilanthroPy-Project/PhilanthroPy). Open-source scikit-learn native toolkit for nonprofit fundraising analytics: leakage-safe donor propensity, lapse, planned-giving, wealth-screening and revenue-forecasting estimators.
+* [PowerCheck](https://yorkoy.github.io/powercheck/). Open-source, non-profit site showing how well power is checked in every country, built only from trusted public data (World Bank, V-Dem).
 
 ## Frameworks, Guidelines, and Standards
 
