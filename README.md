@@ -157,13 +157,14 @@ Curated list of resources about Data for Good, Data Science for Good, Data Scien
 * [Global Partnership for Sustainable Development Goals](https://www.data4sdgs.org). A global network using data to achieve the Sustainable Development Goals—improving lives, fighting inequality, and promoting environmental sustainability.
 * [Open Source for Social Sector Organizations](https://socialimpact.github.com/developers//intro-to-open-source/). A guide on how to implement open source for organizations who are driving social impact.
 * [Our World in Data](https://ourworldindata.org). Research and data to make progress against the world’s largest problems.
-* [UN AI Resource Hub](https://unaihub.aiforgood.itu.int). Explore and share AI-related activities from across the UN system, access resources, foster collaboration, and build on existing initiatives effectively..
-* [UN Global Platform](https://unstats.un.org/bigdata/un-global-platform.cshtml). Data For the World. A global collaboration to harness the power of data for better lives.
+* [Responsible Agentic AI Playbook](https://www.urban.org/research/publication/responsible-agentic-ai-playbook). A Practical Guide for Nonprofits and Government Agencies.
 * [SDG Data Availability Monitor (beta)](https://sdg-monitor.ethz.ch).
 * [The AI Resist List](https://airesistlist.org). Actions against the empire of AI.
 * [The Humanitarian Data Exchange](https://data.humdata.org). Find, share and use humanitarian data all in one place.
 * [THE TECH WORKER HANDBOOK](https://techworkerhandbook.org). The Tech Worker Handbook is a collection of resources for tech workers who are looking to make more informed decisions about whether to speak out on issues that are in the public interest.
 * [The Theory of Change Process Toolkit](https://analysisfunction.civilservice.gov.uk/policy-store/the-analysis-function-theory-of-change-toolkit/). Guidance for Outcome Delivery Plans.
+* [UN AI Resource Hub](https://unaihub.aiforgood.itu.int). Explore and share AI-related activities from across the UN system, access resources, foster collaboration, and build on existing initiatives effectively..
+* [UN Global Platform](https://unstats.un.org/bigdata/un-global-platform.cshtml). Data For the World. A global collaboration to harness the power of data for better lives.
 * [World Inequality Database](https://wid.world).
 * [Work in Data4Good!](https://data4good.work). A list of organizations that leverage data for social and environmental good.
 
