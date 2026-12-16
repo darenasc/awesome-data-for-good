@@ -170,6 +170,7 @@ Curated list of resources about Data for Good, Data Science for Good, Data Scien
 
 ### Tools and libraries
 
+* [HealthVietnam](https://github.com/healthvietnam/healthvietnam.com). Multilingual open public-health hub and directory (15 languages on GitHub, 8 live web locales) offering WHO Asia-Pacific & clinical calculators, 5 CC-BY-4.0 `SKILL.md` clinical guides, and a zero-auth remote MCP server for non-diagnostic health education.
 * [PhilanthroPy](https://github.com/PhilanthroPy-Project/PhilanthroPy). Open-source scikit-learn native toolkit for nonprofit fundraising analytics: leakage-safe donor propensity, lapse, planned-giving, wealth-screening and revenue-forecasting estimators.
 * [PowerCheck](https://yorkoy.github.io/powercheck/). Open-source, non-profit site showing how well power is checked in every country, built only from trusted public data (World Bank, V-Dem).
 
