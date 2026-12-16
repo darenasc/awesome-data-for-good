@@ -155,6 +155,7 @@ Curated list of resources about Data for Good, Data Science for Good, Data Scien
 * [GeoHub](https://geohub.data.undp.org). UNDP GeoHub is a centralised ecosystem of geospatial services to support staff and development policy makers in the context of SDGs.
 * [Global Index on Responsible AI](https://www.responsibleaiindex.org). Measuring progress on the responsible use of AI in over 120 countries around the world.
 * [Global Partnership for Sustainable Development Goals](https://www.data4sdgs.org). A global network using data to achieve the Sustainable Development Goals—improving lives, fighting inequality, and promoting environmental sustainability.
+* [HealthVietnam](https://github.com/healthvietnam/healthvietnam.com). Multilingual open public-health hub and directory (15 languages on GitHub, 8 live web locales) offering WHO Asia-Pacific & clinical calculators, 5 CC-BY-4.0 `SKILL.md` clinical guides, and a zero-auth remote MCP server for non-diagnostic health education.
 * [Open Source for Social Sector Organizations](https://socialimpact.github.com/developers//intro-to-open-source/). A guide on how to implement open source for organizations who are driving social impact.
 * [Our World in Data](https://ourworldindata.org). Research and data to make progress against the world’s largest problems.
 * [Responsible Agentic AI Playbook](https://www.urban.org/research/publication/responsible-agentic-ai-playbook). A Practical Guide for Nonprofits and Government Agencies.
@@ -170,7 +171,6 @@ Curated list of resources about Data for Good, Data Science for Good, Data Scien
 
 ### Tools and libraries
 
-* [HealthVietnam](https://github.com/healthvietnam/healthvietnam.com). Multilingual open public-health hub and directory (15 languages on GitHub, 8 live web locales) offering WHO Asia-Pacific & clinical calculators, 5 CC-BY-4.0 `SKILL.md` clinical guides, and a zero-auth remote MCP server for non-diagnostic health education.
 * [PhilanthroPy](https://github.com/PhilanthroPy-Project/PhilanthroPy). Open-source scikit-learn native toolkit for nonprofit fundraising analytics: leakage-safe donor propensity, lapse, planned-giving, wealth-screening and revenue-forecasting estimators.
 * [PowerCheck](https://yorkoy.github.io/powercheck/). Open-source, non-profit site showing how well power is checked in every country, built only from trusted public data (World Bank, V-Dem).
 
